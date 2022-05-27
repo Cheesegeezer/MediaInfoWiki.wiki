@@ -59,14 +59,14 @@ For Example this is with all settings On for video
 
 ![image](https://user-images.githubusercontent.com/5146466/170714520-548724d3-3a05-4cc0-a400-c09fcd115cce.png)
 
-###5.  Audio Settings - Work in Progress
+### 5.  Audio Settings - Work in Progress
 
 ![image](https://user-images.githubusercontent.com/5146466/170714654-7ed8c8a6-206f-4017-804f-5c640b23e33e.png)
 
 Only One setting here -  This is mainly for AndroidTV or FireTV where there is limited space for displaying the track info
 It uses some Abbreviation on Full names to shorten them.  Such as TrueHD will be shortened to THD.  Dolby Digital Plus to or Digital+
 
-###6.  RESET OPTIONS
+### 6.  RESET OPTIONS
 
 ![image](https://user-images.githubusercontent.com/5146466/170715556-3b338759-bd43-4ff4-8ea9-8e812455ed6b.png)
 
@@ -75,7 +75,7 @@ The Main option here while you test to get it how you want to look is the REFRES
 If you want to remove all the embedded track titles from your files, run the RESET option to clear them.
 
 
-###7.  Running the Schedule Task
+### 7.  Running the Schedule Task
 
 ![image](https://user-images.githubusercontent.com/5146466/170718646-61d11d9d-9293-4105-b5f3-fe0c8ac4180c.png)
 
