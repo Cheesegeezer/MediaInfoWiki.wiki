@@ -1,1 +1,36 @@
-Welcome to the MediaInfo wiki!
+# Welcome to the MediaInfo wiki!
+
+## THIS PLUGIN WILL ADD TRACK TITLES TO YOUR MKV FILES
+## THIS WILL ONLY WORK ON MKV FILES - Emby Friendly Titles are planned
+
+### Lets walk thru the Initial Setup
+
+### 1. Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
+![image](https://user-images.githubusercontent.com/5146466/170710923-2dd99ecf-19c2-440b-bcc4-ac696d9829e1.png)
+
+
+First you will need to download MediaInfoCLI - it must be CLI version as the GUI version will not process the files.
+Example for Windows.
+
+![image](https://user-images.githubusercontent.com/5146466/170711103-b4212a1b-4c31-4366-9928-0b22f2d83aa3.png)
+
+Then Download MKVToolNix **PORTABLE** - this is available in the windows store for a small fee or use the link provided.
+
+![image](https://user-images.githubusercontent.com/5146466/170711563-9d5d7054-d7bf-4a4e-a79b-d45b089b59c3.png)
+
+Once downloaded DO NOT Modify the file names.  
+
+Select the folder paths in the plugin to point to these folders and Click save
+
+![image](https://user-images.githubusercontent.com/5146466/170712090-4837ac11-187b-47bd-b630-736466564258.png)
+
+
+Lets Look at the Settings now
+
+
+
+
+
+
+
+
