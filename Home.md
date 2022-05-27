@@ -82,6 +82,12 @@ If you want to remove all the embedded track titles from your files, run the RES
 Once you have set all your options, Run the Schedule task.  You can also edit the triggers and intervals to set it to run at set periods (Like normal)
 
 
+### 8. Getting the titles to Display in Emby UI Clients
+
+![image](https://user-images.githubusercontent.com/5146466/170722983-81d304e1-76cc-4006-80b3-c42e57725183.png)
+
+Just need to select Prefer Embedded Titles, which is from the Library setting and advanced Tab
+
 
 
 
