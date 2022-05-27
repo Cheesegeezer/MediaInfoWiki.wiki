@@ -1,4 +1,4 @@
-# Welcome to the MediaInfo wiki!
+# Welcome to the MediaInfo for Emby wiki Page
 
 ## THIS PLUGIN WILL REPLACE EMBEDDED TRACK TITLES TO YOUR MKV FILES
 ## THIS WILL ONLY WORK ON MKV FILES - Emby Friendly Titles are planned
