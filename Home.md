@@ -29,17 +29,23 @@ Select the folder paths in the plugin to point to these folders and Click save
 
 **Toggling the switches will autosave the selection (No need to click SAVE)**
 
-1. Global Option to Enable MediaInfo.  
+### 1. Global Option to Enable MediaInfo.  
 ![image](https://user-images.githubusercontent.com/5146466/170712411-156d7857-2721-452f-b9b2-65183fc84900.png)
 
 It is like removing the plugin, except it stays on your server and keeps your settings.  Disabling this will also hide the Task in the Schedule Task Menu
 
-2.  Library Selection Options
+### 2. Auto Run Options
+![image](https://user-images.githubusercontent.com/5146466/170717799-1d77492c-1af5-4d7d-b0db-bde991c2bda4.png)
+
+This will automatically run the library scan after MediaInfo task has completed.  
+If you have Real Time Monitoring enabled.  The results will start to process in the background, however I have found that completing the Library scan ensures that all embedded titles have been updated in the Emby Client UI.
+
+### 3.  Library Selection Options
 ![image](https://user-images.githubusercontent.com/5146466/170712833-d6dd89d4-202e-45f6-abaf-c9e1addc06f2.png)
 
 These are very self explanatory - This will only work on Types Movie and Episodes, this will not run on music or anything else that isn't in a Movie or TV Series Library.
 
-3.  Video Display Settings
+### 4.  Video Display Settings
 These settings will adjust how the overall look will be displayed on your Emby Client
 ![image](https://user-images.githubusercontent.com/5146466/170713447-9409ebe2-877e-4260-b885-aa3ed4c381ca.png)
 
@@ -53,20 +59,28 @@ For Example this is with all settings On for video
 
 ![image](https://user-images.githubusercontent.com/5146466/170714520-548724d3-3a05-4cc0-a400-c09fcd115cce.png)
 
-### Audio Settings - Work in Progress
+###5.  Audio Settings - Work in Progress
 
 ![image](https://user-images.githubusercontent.com/5146466/170714654-7ed8c8a6-206f-4017-804f-5c640b23e33e.png)
 
 Only One setting here -  This is mainly for AndroidTV or FireTV where there is limited space for displaying the track info
 It uses some Abbreviation on Full names to shorten them.  Such as TrueHD will be shortened to THD.  Dolby Digital Plus to or Digital+
 
-### RESET OPTIONS
+###6.  RESET OPTIONS
 
 ![image](https://user-images.githubusercontent.com/5146466/170715556-3b338759-bd43-4ff4-8ea9-8e812455ed6b.png)
 
 The Main option here while you test to get it how you want to look is the REFRESH.  This will clear the stored list(so items don't get reprocessed everytime) and just overwrite the existing embedded.
 
-If you want to remove all the embedded track titles from your files
+If you want to remove all the embedded track titles from your files, run the RESET option to clear them.
+
+
+###7.  Running the Schedule Task
+
+![image](https://user-images.githubusercontent.com/5146466/170718646-61d11d9d-9293-4105-b5f3-fe0c8ac4180c.png)
+
+Once you have set all your options, Run the Schedule task.  You can also edit the triggers and intervals to set it to run at set periods (Like normal)
+
 
 
 
