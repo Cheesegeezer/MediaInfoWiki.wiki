@@ -1,6 +1,6 @@
 # Welcome to the MediaInfo wiki!
 
-## THIS PLUGIN WILL ADD TRACK TITLES TO YOUR MKV FILES
+## THIS PLUGIN WILL REPLACE EMBEDDED TRACK TITLES TO YOUR MKV FILES
 ## THIS WILL ONLY WORK ON MKV FILES - Emby Friendly Titles are planned
 
 ### Lets walk thru the Initial Setup
@@ -27,6 +27,8 @@ Select the folder paths in the plugin to point to these folders and Click save
 
 ### Lets Look at the Settings now
 
+**Toggling the switches will autosave the selection (No need to click SAVE)**
+
 1. Global Option to Enable MediaInfo.  
 ![image](https://user-images.githubusercontent.com/5146466/170712411-156d7857-2721-452f-b9b2-65183fc84900.png)
 
@@ -42,12 +44,31 @@ These settings will adjust how the overall look will be displayed on your Emby C
 ![image](https://user-images.githubusercontent.com/5146466/170713447-9409ebe2-877e-4260-b885-aa3ed4c381ca.png)
 
 For Example this is with all settings On for video
+
 ![image](https://user-images.githubusercontent.com/5146466/170714060-02fa6d29-da4f-4404-a09b-f63befe62336.png)
 
 ![image](https://user-images.githubusercontent.com/5146466/170714139-04aeae90-f675-454e-9c7b-aee77a874a60.png)
 
-
 ![image](https://user-images.githubusercontent.com/5146466/170714274-3c06de53-daf5-456a-91db-f586c8bd8a39.png)
+
+![image](https://user-images.githubusercontent.com/5146466/170714520-548724d3-3a05-4cc0-a400-c09fcd115cce.png)
+
+### Audio Settings - Work in Progress
+
+![image](https://user-images.githubusercontent.com/5146466/170714654-7ed8c8a6-206f-4017-804f-5c640b23e33e.png)
+
+Only One setting here -  This is mainly for AndroidTV or FireTV where there is limited space for displaying the track info
+It uses some Abbreviation on Full names to shorten them.  Such as TrueHD will be shortened to THD.  Dolby Digital Plus to or Digital+
+
+### RESET OPTIONS
+
+![image](https://user-images.githubusercontent.com/5146466/170715556-3b338759-bd43-4ff4-8ea9-8e812455ed6b.png)
+
+The Main option here while you test to get it how you want to look is the REFRESH.  This will clear the stored list(so items don't get reprocessed everytime) and just overwrite the existing embedded.
+
+If you want to remove all the embedded track titles from your files
+
+
 
 
 
