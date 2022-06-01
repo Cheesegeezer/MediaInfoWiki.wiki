@@ -1,9 +1,13 @@
 
 ## Background
 
-The Thumbnail and Chapter images created by emby when using HDR sources and displayed on a SDR screen or a HDR screen before playback begins - look generally colourless and very 'off'.
+The Thumbnail and Chapter images created by emby when using HDR sources and displayed on a SDR screen or a HDR screen before playback begins (*) - look generally colourless and very 'off'.
 
 This extension to the MediaInfo Plugin gives you the option of replacing all the necessary Thumbnails & Chapter points with tonemapped images created from the original HDR source - thus more accurately representing the SDR equivalent image.
+
+(*) HDR TV's will generally only activate their HDR 'Mode' when playback begins - thus the menu's and chapters will be in 'SDR' mode.
+
+Emby have also chosen to change various gamma elements in the original images to try and improve it vs raw SDR - but this is no substitute for correctly tonemapping it. 
 
 ## Examples
 
