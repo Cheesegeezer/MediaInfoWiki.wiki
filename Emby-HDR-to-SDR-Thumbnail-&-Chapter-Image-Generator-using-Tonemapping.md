@@ -7,4 +7,7 @@ This extension to the MediaInfo Plugin gives you the option of replacing all the
 
 ## Examples
 
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bad_HDR_Chapters_and_Thumbs.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bad_HDR_Chapters_and_Thumbs.PNG)
+
+As you can see above, these chapter points are colourless and dull because they are created from the HDR Source without proper tonemapping.
 
