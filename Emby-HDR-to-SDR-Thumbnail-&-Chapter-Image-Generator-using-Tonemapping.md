@@ -1,6 +1,4 @@
 
-# Emby HDR to SDR Thumbnail & Chapter Image Generator using Tonemapping
-
 ## Background
 
 The Thumbnail and Chapter images created by emby when using HDR sources and displayed on a SDR screen or a HDR screen before playback begins - look generally colourless and very 'off'.
