@@ -11,7 +11,7 @@ Emby have also chosen to change various contrast, gamma and saturation elements 
 
 ## Examples
 
-### Chapters
+Applies to both Chapters and Preview Thumbnails (10 second)
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bad_HDR_Chapters_and_Thumbs.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bad_HDR_Chapters_and_Thumbs.PNG)
 
