@@ -20,3 +20,7 @@ As you can see above, these chapter points are colourless and dull because they 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/good_HDR_Chapters_and_Thumbs.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/good_HDR_Chapters_and_Thumbs.PNG)
 
 The above images have been passed though the Plugin and are now using HDR > SDR tonemapping.   They are much more vibrant and pleasing to look at.
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bad3_HDR_Chapters_and_Thumbs.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bad3_HDR_Chapters_and_Thumbs.PNG)
+No tonemapping ..
+
