@@ -26,3 +26,12 @@ No tonemapping ..
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/good3_HDR_Chapters_and_Thumbs.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/good3_HDR_Chapters_and_Thumbs.PNG)
 With Tonemapping ..
+
+## Requirements / Prerequisites
+
+**Emby FFMpeg**
+
+The emby version of ffmpeg must be used ..
+
+
+
