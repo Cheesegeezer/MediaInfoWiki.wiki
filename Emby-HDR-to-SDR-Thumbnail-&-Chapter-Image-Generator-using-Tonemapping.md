@@ -29,19 +29,21 @@ With Tonemapping ..
 
 ## Requirements / Prerequisites
 
-**Emby FFMpeg**
+> Emby FFMpeg
 
 The emby version of ffmpeg must be used as this plugin uses a variant of the quick-image-series process which uses a much faster way of grabbing images every 10 seconds to create the thumbnails.    There is no special setup here - the setting/location of ffmpeg is taken from the emby system.
 
-**Temp JPG files**
+> Temp JPG files
 
 The standard BIF creation process can be very intensive as it creates 100's maybe 1000's of small JPG files to then compile into a BIF file for Emby to use. We are now adding tonemapping into the equation - meaning that the entire process can use a lot of resources on lower powered systems.
 
 The temp jpg files are written to **<emby root location>/programdata/plugins/configurations/BIFTempImages**  We suggest this is a SSD/NVME fast I/O capable location.
 
-** BIFTool **
+> BIFTool
 
 This plugin makes use of the Roku supplied BIFTool - downloaded from here - [Roku BIF Tool](https://developer.roku.com/en-gb/docs/developer-program/media-playback/trick-mode/bif-file-creation.md#!)
+
+
 
 It has only been tested on Windows, but the tool appears to be available for - Mac, Linux & Windows
 
