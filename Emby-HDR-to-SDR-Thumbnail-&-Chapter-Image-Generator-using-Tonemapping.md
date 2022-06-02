@@ -93,8 +93,11 @@ Extensive Info and Debug logging is available using the **Media Info-HDRConvert*
 Example log below -
 
 `2022-06-02 18:23:34.311 Info Media Info-HDRConvert:: HDR Conversion TASK IS STARTING`
+
 `2022-06-02 18:23:34.311 Info Media Info-HDRConvert:: HDR Reprocess Items is ON - Resetting Lists...`
+
 `2022-06-02 18:23:34.311 Info Media Info-HDRConvert:: Resetting HDR Lists for Movies & TV Episodes...`
+
 `2022-06-02 18:23:34.311 Info Media Info-HDRConvert:: Lists for HDR Movies & TV Episodes successfully Reset`
 `2022-06-02 18:23:34.311 Info Media Info-HDRConvert:: Getting All Movies in Library`
 `2022-06-02 18:23:34.513 Info Media Info-HDRConvert:: **Filtering HDR Movies**`
