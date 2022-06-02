@@ -27,11 +27,11 @@ No tonemapping ..
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/good3_HDR_Chapters_and_Thumbs.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/good3_HDR_Chapters_and_Thumbs.PNG)
 With Tonemapping ..
 
-## Requirements / Prerequisites
+## Usage / Requirements / Prerequisites
 
 > Emby FFMpeg
 
-The emby version of ffmpeg must be used as this plugin uses a variant of the quick-image-series process which uses a much faster way of grabbing images every 10 seconds to create the thumbnails.    There is no special setup here - the setting/location of ffmpeg is taken from the emby system.
+The emby version of ffmpeg must be used as this plugin uses a variant of the _quick-image-series_ process which uses a much faster way of grabbing images every 10 seconds to create the thumbnails.    There is no special setup here - the setting/location of ffmpeg is taken from the emby system.
 
 > Temp JPG files
 
@@ -43,12 +43,24 @@ The temp jpg files are written to **<emby root location>/programdata/plugins/con
 
 This plugin makes use of the Roku supplied BIFTool - downloaded from here - [Roku BIF Tool](https://developer.roku.com/en-gb/docs/developer-program/media-playback/trick-mode/bif-file-creation.md#!)
 
-
-
 It has only been tested on Windows, but the tool appears to be available for - Mac, Linux & Windows
 
+Once downloaded/installed - simply point to biftool.exe in the option below -
 
- 
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/biftool_save.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/biftool_save.PNG)
+
+> BIF Output
+
+Currently the plugin only saves the tonemapped BIF files when they are stored with the source files.  This option is turned on in the Library settings by toggling the Advanced bar ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/advanced.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/advanced.PNG)
+
+and then ticking the option to store with the source media.
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/save_location.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/save_location.PNG)
+
+As an example - if my source file was in c:\media\mymovie.mkv - then the associated bif file would now be created in c:\media\mymovie.bif
+
+If you already have this option set - then the new bif files will overwrite the existing ones.
+
 
 
 
