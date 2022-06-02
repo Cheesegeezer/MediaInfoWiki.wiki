@@ -75,16 +75,16 @@ Any emby Item that is classed as HDR will have it's BIF file tonemapped using th
 
 The following HDR types are supported -
 
-> HDR10
-> HDR10+
-> HLG
-> Dolby Vision - Profiles 7 & 8
+* > HDR10
+* > HDR10+
+* > HLG
+* > Dolby Vision - Profiles 7 & 8
 
-The following HDR types are supported but the output will result in purple or green colour issues.  
+The following HDR types are 'supported' but the output will result in purple or green colour issues.  
 
-> Dolby Vision - Profiles 5
+* > Dolby Vision - Profiles 5
 
-This is simply because Dolby Vision profile 5 has no HDR backwards compatible colour data and thus, no tonemapping algoritm available at time of publishing can correctly tonemap this source.
+This is simply because Dolby Vision profile 5 has no HDR backwards compatible colour data and thus, no tonemapping algorithm available at time of publishing can correctly tonemap this source.  Emby itself has the same issues - this is not a plugin issue.
 
 
 
