@@ -29,17 +29,17 @@ With Tonemapping ..
 
 ## Usage / Requirements / Prerequisites
 
-> Emby FFMpeg
+### Emby FFMpeg
 
 The emby version of ffmpeg must be used as this plugin uses a variant of the _quick-image-series_ process which uses a much faster way of grabbing images every 10 seconds to create the thumbnails.    There is no special setup here - the setting/location of ffmpeg is taken from the emby system.
 
-> Temp JPG files
+### Temp JPG files
 
 The standard BIF creation process can be very intensive as it creates 100's maybe 1000's of small JPG files to then compile into a BIF file for Emby to use. We are now adding tonemapping into the equation - meaning that the entire process can use a lot of resources on lower powered systems.
 
 The temp jpg files are written to **<emby root location>/programdata/plugins/configurations/BIFTempImages**  We suggest this is a SSD/NVME fast I/O capable location.
 
-> BIFTool
+### BIFTool
 
 This plugin makes use of the Roku supplied BIFTool - downloaded from here - [Roku BIF Tool](https://developer.roku.com/en-gb/docs/developer-program/media-playback/trick-mode/bif-file-creation.md#!)
 
@@ -49,7 +49,7 @@ Once downloaded/installed - simply point to biftool.exe in the option below -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/biftool_save.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/biftool_save.PNG)
 
-> BIF Output
+### BIF Output
 
 Currently the plugin only saves the tonemapped BIF files when they are stored with the source files.  This option is turned on in the Library settings by toggling the Advanced bar -
 
@@ -62,6 +62,29 @@ and then ticking the option to store with the source media -
 As an example - if my source file was in _c:\media\mymovie.mkv_ - then the associated bif file would now be created in _c:\media\mymovie.bif_
 
 If you already have this option set - then the new bif files will **overwrite** the existing ones.
+
+### Library Selection
+
+You can select to do this on Movies/Films and/or TV Series - but the Item must be HDR - see below -
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bif_options2.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bif_options2.PNG)
+
+### HDR File Types
+
+Any emby Item that is classed as HDR will have it's BIF file tonemapped using the Mobius algorithm.  This was chosen as it creates the brightest and most vivid of images - well suited to Chapter and Thumbnail duties.
+
+The following HDR types are supported -
+
+> HDR10
+> HDR10+
+> HLG
+> Dolby Vision - Profiles 7 & 8
+
+The following HDR types are supported but the output will result in purple or green colour issues.  
+
+> Dolby Vision - Profiles 5
+
+This is simply because Dolby Vision profile 5 has no HDR backwards compatible colour data and thus, no tonemapping algoritm available at time of publishing can correctly tonemap this source.
 
 
 
