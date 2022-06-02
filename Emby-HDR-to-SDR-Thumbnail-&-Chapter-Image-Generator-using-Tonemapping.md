@@ -9,6 +9,10 @@ This extension to the MediaInfo Plugin gives you the option of replacing all the
 
 Emby have also chosen to change various contrast, gamma and saturation elements in the original images to try and improve it vs raw SDR - but this is no substitute for correctly tonemapping it as you an see from the examples below.
 
+## Plugin Options Overview
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bif_options.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bif_options.PNG)
+
 ## Examples
 
 Applies to both Chapters and Preview Thumbnails (10 second)
