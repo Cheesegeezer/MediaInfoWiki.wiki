@@ -86,6 +86,12 @@ The following HDR types are 'supported' but the output will result in purple or 
 
 This is simply because Dolby Vision profile 5 has no HDR backwards compatible colour data and thus, no tonemapping algorithm available at time of publishing can correctly tonemap this source.  Emby itself has the same issues - this is not a plugin issue.
 
+### Running / Scheduling
+
+This feature has it's own task which can be run directly from the Emby Scheduler or scheduled to run after X hours etc -
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/schedule.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/schedule.PNG)
+
 ### Logging
 
 Extensive Info and Debug logging is available using the **Media Info-HDRConvert** log class.
