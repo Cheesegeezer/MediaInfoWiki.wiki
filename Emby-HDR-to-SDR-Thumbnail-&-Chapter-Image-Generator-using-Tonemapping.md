@@ -51,15 +51,17 @@ Once downloaded/installed - simply point to biftool.exe in the option below -
 
 > BIF Output
 
-Currently the plugin only saves the tonemapped BIF files when they are stored with the source files.  This option is turned on in the Library settings by toggling the Advanced bar ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/advanced.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/advanced.PNG)
+Currently the plugin only saves the tonemapped BIF files when they are stored with the source files.  This option is turned on in the Library settings by toggling the Advanced bar -
 
-and then ticking the option to store with the source media.
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/advanced.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/advanced.PNG)
+
+and then ticking the option to store with the source media -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/save_location.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/save_location.PNG)
 
-As an example - if my source file was in c:\media\mymovie.mkv - then the associated bif file would now be created in c:\media\mymovie.bif
+As an example - if my source file was in _c:\media\mymovie.mkv_ - then the associated bif file would now be created in _c:\media\mymovie.bif_
 
-If you already have this option set - then the new bif files will overwrite the existing ones.
+If you already have this option set - then the new bif files will **overwrite** the existing ones.
 
 
 
