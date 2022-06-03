@@ -22,7 +22,7 @@ Then Download MKVToolNix **PORTABLE** - this is available in the windows store f
 
 Once downloaded, Select the file paths in the plugin to point to the respective files and Click save
 
-**Linux users may need to give elevated access right for these to work.**
+**Linux users may need to give elevated access rights for these to work.**
 
 ![image](https://user-images.githubusercontent.com/5146466/171920299-20af90b1-9766-4295-be50-55abed202d7b.png)
 
@@ -35,7 +35,9 @@ Once downloaded, Select the file paths in the plugin to point to the respective 
 ### 1. Global Option to Enable MediaInfo.  
 ![image](https://user-images.githubusercontent.com/5146466/170712411-156d7857-2721-452f-b9b2-65183fc84900.png)
 
-It is like removing the plugin, except it stays on your server and keeps your settings.  Disabling this will also hide the Task in the Schedule Task Menu
+With this enabled - the plugin will automatically set your settings to **"Prefer Embedded Titles"** - See Point 8 Below
+
+Disabling this, is like removing the plugin, except it stays on your server and keeps your settings.  Disabling this will also hide the Task in the Schedule Task Menu
 
 ### 2. Auto Run Options
 ![image](https://user-images.githubusercontent.com/5146466/170717799-1d77492c-1af5-4d7d-b0db-bde991c2bda4.png)
