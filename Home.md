@@ -21,7 +21,8 @@ Then Download MKVToolNix **PORTABLE** - this is available in the windows store f
 ![image](https://user-images.githubusercontent.com/5146466/170711563-9d5d7054-d7bf-4a4e-a79b-d45b089b59c3.png)
 
 Once downloaded, Select the file paths in the plugin to point to the respective files and Click save
-Linux users may need to give elevated access right for these to work.
+
+**Linux users may need to give elevated access right for these to work.**
 
 ![image](https://user-images.githubusercontent.com/5146466/171920299-20af90b1-9766-4295-be50-55abed202d7b.png)
 
