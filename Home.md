@@ -3,6 +3,8 @@
 ## THIS PLUGIN WILL REPLACE EMBEDDED TRACK TITLES TO YOUR MKV FILES
 ## THIS WILL ONLY WORK ON MKV FILES
 
+***
+
 ### Lets walk thru the Initial Setup
 
 ## 1. Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
@@ -23,6 +25,7 @@ Linux users may need to give elevated access right for these to work.
 
 ![image](https://user-images.githubusercontent.com/5146466/170712090-4837ac11-187b-47bd-b630-736466564258.png)
 
+***
 
 ### Lets Look at the Settings now
 
@@ -73,6 +76,7 @@ The Main option here while you test to get it how you want to look is the REFRES
 
 If you want to remove all the embedded track titles from your files, run the RESET option to clear them.
 
+***
 
 ### 7.  Running the Schedule Task
 
@@ -80,8 +84,11 @@ If you want to remove all the embedded track titles from your files, run the RES
 
 Once you have set all your options, Run the Schedule task.  You can also edit the triggers and intervals to set it to run at set periods (Like normal)
 
+***
 
 ### 8. Getting the titles to Display in Emby UI Clients
+
+If MediaInfo Plugin global Enabled is set to on.  The below setting is automatically set to ON (To mainly help simplify the input requirement from the user).
 
 ![image](https://user-images.githubusercontent.com/5146466/170722983-81d304e1-76cc-4006-80b3-c42e57725183.png)
 
