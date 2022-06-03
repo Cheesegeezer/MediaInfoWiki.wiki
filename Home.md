@@ -1,11 +1,11 @@
 # Welcome to the MediaInfo for Emby wiki Page
 
 ## THIS PLUGIN WILL REPLACE EMBEDDED TRACK TITLES TO YOUR MKV FILES
-## THIS WILL ONLY WORK ON MKV FILES - Emby Friendly Titles are planned
+## THIS WILL ONLY WORK ON MKV FILES
 
 ### Lets walk thru the Initial Setup
 
-### 1. Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
+## 1. Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
 ![image](https://user-images.githubusercontent.com/5146466/170710923-2dd99ecf-19c2-440b-bcc4-ac696d9829e1.png)
 
 
@@ -18,9 +18,8 @@ Then Download MKVToolNix **PORTABLE** - this is available in the windows store f
 
 ![image](https://user-images.githubusercontent.com/5146466/170711563-9d5d7054-d7bf-4a4e-a79b-d45b089b59c3.png)
 
-Once downloaded DO NOT Modify the file names.  
-
-Select the folder paths in the plugin to point to these folders and Click save
+Once downloaded, Select the file paths in the plugin to point to the respective files and Click save
+Linux users may need to give elevated access right for these to work.
 
 ![image](https://user-images.githubusercontent.com/5146466/170712090-4837ac11-187b-47bd-b630-736466564258.png)
 
