@@ -1,5 +1,5 @@
 
-## Background
+## 1 - Background
 
 The Thumbnail and Chapter images created by emby when using HDR sources and displayed on a SDR screen or a HDR screen before playback begins (*) - look generally colourless and very 'off'.
 
@@ -9,11 +9,11 @@ This extension to the MediaInfo Plugin gives you the option of replacing all the
 
 Emby have also chosen to change various contrast, gamma and saturation elements in the original images to try and improve it vs raw SDR - but this is no substitute for correctly tonemapping it as you an see from the examples below.
 
-## Plugin Options Overview
+## 2 - Plugin Options Overview
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bif_options.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bif_options.PNG)
 
-## Examples
+## 3 - Examples
 
 Applies to both Chapters and Preview Thumbnails (10 second)
 
@@ -31,19 +31,19 @@ No tonemapping ..
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/good3_HDR_Chapters_and_Thumbs.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/good3_HDR_Chapters_and_Thumbs.PNG)
 With Tonemapping ..
 
-## Usage / Requirements / Prerequisites
+## 4 - Usage / Requirements / Prerequisites
 
-### Emby FFMpeg
+### 4.1 - Emby FFMpeg
 
 The emby version of ffmpeg must be used as this plugin uses a variant of the _quick-image-series_ process which uses a much faster way of grabbing images every 10 seconds to create the thumbnails.    There is no special setup here - the setting/location of ffmpeg is taken from the emby system.
 
-### Temp JPG files
+### 4.2 - Temp JPG files
 
 The standard BIF creation process can be very intensive as it creates 100's maybe 1000's of small JPG files to then compile into a BIF file for Emby to use. We are now adding tonemapping into the equation - meaning that the entire process can use a lot of resources on lower powered systems.
 
 The temp jpg files are written to **<emby root location>/programdata/plugins/configurations/BIFTempImages**  We suggest this is a SSD/NVME fast I/O capable location.
 
-### BIFTool
+### 4.3 - BIFTool
 
 This plugin makes use of the Roku supplied BIFTool - downloaded from here - [Roku BIF Tool](https://developer.roku.com/en-gb/docs/developer-program/media-playback/trick-mode/bif-file-creation.md#!)
 
@@ -53,7 +53,7 @@ Once downloaded/installed - simply point to biftool.exe in the option below -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/biftool_save.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/biftool_save.PNG)
 
-### BIF Output
+### 4.4 - BIF Output
 
 Currently the plugin only saves the tonemapped BIF files when they are stored with the source files.  This option is turned on in the Library settings by toggling the Advanced bar -
 
@@ -67,13 +67,13 @@ As an example - if my source file was in _c:\media\mymovie.mkv_ - then the assoc
 
 If you already have this option set - then the new bif files will **overwrite** the existing ones.
 
-### Library Selection
+### 4.5 - Library Selection
 
 You can select to do this on Movies/Films and/or TV Series - but the Item must be HDR - see below -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bif_options2.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/bif_options2.PNG)
 
-### HDR File Types
+### 4.6 - HDR File Types
 
 Any emby Item that is classed as HDR will have it's BIF file tonemapped using the Mobius algorithm.  This was chosen as it creates the brightest and most vivid of images - well suited to Chapter and Thumbnail duties.
 
@@ -92,23 +92,14 @@ This is simply because Dolby Vision profile 5 has no HDR backwards compatible co
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/dv5_green_purple.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/dv5_green_purple.PNG)
 
-### Running / Scheduling
+### 4.7 - Running / Scheduling
 
 This feature has it's own task which can be run directly from the Emby Scheduler or scheduled to run after X hours etc -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/schedule.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/schedule.PNG)
 
-### Logging
+### 4.8 - Logging
 
 Extensive Info and Debug logging is available using the **Media Info-HDRConvert** log class.
 
 Example log [here](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/biflog.txt)
-
-
-
-
-
-
-
-
-
