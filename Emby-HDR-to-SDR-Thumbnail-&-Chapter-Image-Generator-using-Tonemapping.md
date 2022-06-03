@@ -75,6 +75,8 @@ This feature has it's own task which can be run directly from the Emby Scheduler
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/schedule.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/schedule.PNG)
 
+If the task is cancelled, it will finish the current Item and then cancel the rest.  It will resume where it left off if there are more HDR Items to process.
+
 ## 6 - Compatibility
 
 Any emby Item that is classed as HDR will have it's BIF file tonemapped using the Mobius algorithm.  This was chosen as it creates the brightest and most vivid of images - well suited to Chapter and Thumbnail duties.
@@ -103,6 +105,14 @@ The standard BIF creation process can be very intensive as it creates 100's mayb
 The temp jpg files are written to **<emby root location>/programdata/plugins/configurations/BIFTempImages**  
 
 To increase performance, we suggest this is a SSD/NVME fast I/O capable location.
+
+### 7.2 - CPU Performance
+
+The ffmpeg process used is already part multithreaded where it is applicable to do so.  Increasing to more than one ffmpeg 'process' is not an option at this time as the process is already intensive on lower power systems and we do not wish to cause performance issues with the daily running of the system.  
+
+### 7.3 - Running this process kills my disk/cpu performance ..
+
+All we can suggest is using the scheduler to run out of normal usage hours - or stick with the non-tonemapped images.
 
 ## 8 - Logging
 
