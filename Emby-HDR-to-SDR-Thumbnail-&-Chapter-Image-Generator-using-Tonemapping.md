@@ -84,11 +84,13 @@ The following HDR types are supported -
 * HLG
 * Dolby Vision - Profiles 7 & 8
 
-The following HDR types are 'supported' but the output will result in purple or green colour issues.  
+The following HDR types are not supported -
 
 * Dolby Vision - Profiles 5
 
-This is simply because Dolby Vision profile 5 has no HDR backwards compatible colour data and thus, no tonemapping algorithm available at time of publishing can correctly tonemap this source.  Emby itself has the same issues - this is not a plugin issue.
+This is simply because Dolby Vision profile 5 has no HDR backwards compatible colour data and thus has no HDR colour primary value - thus it is ignored - retaining the original Emby thumbail images with the purple and green tinge.
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/dv5_green_purple.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/dv5_green_purple.PNG)
 
 ### Running / Scheduling
 
