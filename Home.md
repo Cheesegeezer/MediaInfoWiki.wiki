@@ -13,6 +13,7 @@
 ## 1. Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
 
 For more Help on your specific system - **[PLEASE CHECK HERE](https://github.com/Cheesegeezer/MediaInfoWiki/wiki/Various-OS-Installation-Help)**
+
 If you wish to contribute a guide to help other users, **[head to the forums and add your guide ](https://emby.media/community/index.php?/topic/108984-mediainfo-for-emby-pluginhdr-vision-atmos-dtsx/)**
 
 ![image](https://user-images.githubusercontent.com/5146466/170710923-2dd99ecf-19c2-440b-bcc4-ac696d9829e1.png)
