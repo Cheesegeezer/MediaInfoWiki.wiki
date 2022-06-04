@@ -5,6 +5,12 @@
 
 ## 2. Synology NAS
 
+Here's the repository, which you will need to add to Package Center in order to get the MediaInfo and MKVToolNix packages.  Then just click on Community and install as normal.
+
+**[SynoCommunity](https://packages.synocommunity.com/)**
+
+![image](https://user-images.githubusercontent.com/5146466/171997841-3682e6a5-1f74-46c8-aaa5-19ca1f4a7c98.png)
+
 ## 3. MAC
 
 ## 4. Linux
