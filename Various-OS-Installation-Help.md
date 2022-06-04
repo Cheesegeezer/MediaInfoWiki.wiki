@@ -4,6 +4,7 @@
 ## 1. Windows
 
 ## 2. Synology NAS
+__Courtesy of Frostbyte__
 
 Here's the repository, which you will need to add to Package Center in order to get the MediaInfo and MKVToolNix packages.  Then just click on Community and install as normal.
 
