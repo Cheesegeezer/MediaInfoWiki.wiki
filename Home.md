@@ -95,7 +95,7 @@ If you wish to exclude an Item from either a Reset, Refresh or initial update - 
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/exclude.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/exclude.PNG)
 
-The Item Id can be found in a browser by looking at the browser bar -
+The Item Id can be found in a browser by looking at the browser address bar -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/id.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/id.PNG)
 
