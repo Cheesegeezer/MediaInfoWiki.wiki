@@ -77,6 +77,10 @@ This feature has it's own task which can be run directly from the Emby Scheduler
 
 If the task is cancelled, it will finish the current Item and then cancel the rest.  It will resume where it left off if there are more HDR Items to process.
 
+### 5.3 - Exclusions
+
+If you have an media items that you wish the Plugin to ignore during a reset, refresh or initial run - then just add the Emby Id of the items seperated by commas into the list.
+
 ## 6 - Compatibility
 
 Any emby Item that is classed as HDR will have it's BIF file tonemapped using the Mobius algorithm.  This was chosen as it creates the brightest and most vivid of images - well suited to Chapter and Thumbnail duties.
