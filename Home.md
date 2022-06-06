@@ -89,7 +89,17 @@ If you want to remove all the embedded track titles from your files, run the RES
 
 ***
 
-### 7.  Running the Schedule Task
+### 7. Exclude Options
+
+If you wish to exclude an Item from either a Reset, Refresh or initial update - then just add that Items unique emby Id into the list.
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/exclude.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/exclude.PNG)
+
+The Item Id can be found in a browser by looking at the browser bar -
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/id.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/id.PNG)
+
+### 8.  Running the Schedule Task
 
 ![image](https://user-images.githubusercontent.com/5146466/170718646-61d11d9d-9293-4105-b5f3-fe0c8ac4180c.png)
 
@@ -97,7 +107,7 @@ Once you have set all your options, Run the Schedule task.  You can also edit th
 
 ***
 
-### 8. Getting the titles to Display in Emby UI Clients
+### 9. Getting the titles to Display in Emby UI Clients
 
 If MediaInfo Plugin global Enabled is set to on.  The below setting is automatically set to ON (To mainly help simplify the input requirement from the user).
 
