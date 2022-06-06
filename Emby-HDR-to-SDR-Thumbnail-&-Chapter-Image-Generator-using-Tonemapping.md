@@ -124,7 +124,7 @@ Example log [here](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/biflo
 
 ### 9.1 - DTS:X Imax
 
-It has been brought to out attention that MediaInfo is not correctly identifying DTS:X for IMX enhanced movies and sees them as regular DTS-HD MA 7.1
+It has been brought to out attention that MediaInfo is not correctly identifying DTS:X for IMAX enhanced movies and sees them as regular DTS-HD MA 7.1
 This is an outstanding issue with MediaInfo CLI itself - issue #422
 
 See [here](https://emby.media/community/index.php?/topic/108984-mediainfo-for-emby-pluginhdr-vision-atmos-dtsx/&do=findComment&comment=1151568) for full details in the Emby Forums
