@@ -122,7 +122,7 @@ Example log [here](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/biflo
 
 ## 9 - Known Issues
 
-### 9.1 - DTS:X Imax
+### 9.1 - DTS:X IMAX
 
 It has been brought to out attention that MediaInfo is not correctly identifying DTS:X for IMAX enhanced movies and sees them as regular DTS-HD MA 7.1
 This is an outstanding issue with MediaInfo CLI itself - issue #422
