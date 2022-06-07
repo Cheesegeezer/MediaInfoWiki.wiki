@@ -83,7 +83,7 @@ It uses some Abbreviation on Full names to shorten them.  TrueHD will be shorten
 
 > **Show Bit Depth** - For the Audiophiles out there - Add the Bit Depth to the Audio Codec.
 
-> **Show the Default Track** - If there are more than one Audio Track in the container this will show which track is the default one.  However, if there is only one Audio track in the file, even with this setting on, "Default" will not be shown to conserve space.
+> **Show the Default Track** - If there is more than one Audio Track in the container, this will show which track is the default one.  ie the one that will play without any manual selection.  However, if there is only one Audio track in the file, even with this setting on, (Default) will not be shown to conserve space.
 
 > **RBJTech Style Formatting** - Is one that puts the channels after the Codec followed by the Extensions for Audio Tracks in Square Brackets. for example, it will shows **Dolby THD 7.1 [Atmos]** instead of **Dolby TrueHD Atmos 7.1**.  It's also a format that has been tested on Fire TV and Android TV to ensure that all named tracks display correctly in the limited space available.
 
