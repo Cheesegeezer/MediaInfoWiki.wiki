@@ -74,10 +74,16 @@ For Example this is with all settings On for video
 
 ### 5.  Audio Settings - Work in Progress
 
-![image](https://user-images.githubusercontent.com/5146466/170714654-7ed8c8a6-206f-4017-804f-5c640b23e33e.png)
+![image](https://user-images.githubusercontent.com/5146466/172378139-36a17e72-718d-463c-91c3-1c6608f804db.png)
 
-Only One setting here -  This is mainly for AndroidTV or FireTV where there is limited space for displaying the track info
+Abbreviate Names -  This is mainly for AndroidTV or FireTV where there is limited space for displaying the track info
 It uses some Abbreviation on Full names to shorten them.  Such as TrueHD will be shortened to THD.  Dolby Digital Plus to or Digital+
+
+Show Sample Rate and Bit Depth are self explainitary
+
+Show the Default Track - If there are more than one Audio Tracks in the container this will show which track is the default one.  However, if there is only one Audio track in the file, even with this setting on "Default" will not be shown as there is not point.
+
+RBJTech Style Formatting - Is one that puts Extensions for Audio Tracks in Square Brackets to denote the additional features.  It's also a format that has been tested on Fire TV and Android TV to ensure that all tracks display correctly.
 
 ### 6.  RESET OPTIONS
 
