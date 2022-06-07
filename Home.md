@@ -115,7 +115,13 @@ If MediaInfo Plugin global Enabled is set to on.  The below setting is automatic
 
 Just need to select Prefer Embedded Titles, which is from the Library setting and advanced Tab
 
-### 10. Known Issues
+### 10. Failed Items
+
+If updating the MKV fails for whatever reason (usually because the file is locked) then the Plugin will not add it to the processed list and thus it will try again on the next scheduled run.
+
+If you note that an item has repeatedly not updated - then please look in the emby log for details of the failure - it will show as a 'Warn' log type - and then check emby has write access to that MKV file.
+
+### 11. Known Issues
 
 10.1 - Docker
 
