@@ -18,7 +18,5 @@ Here's the repository, which you will need to add to Package Center in order to 
 
 ## 5. Docker
 
-## 6. Docker
-
 As this plugin requires third party executables that are not part of the Official Emby Docker build - this unfortunately means that it is not currently possible to use this Plugin if using Docker.
 
