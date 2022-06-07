@@ -115,7 +115,7 @@ Once you have set all your options, Run the Schedule task.  You can also edit th
 
 ### 9. Getting the titles to Display in Emby UI Clients
 
-If MediaInfo Plugin global Enabled is set to on.  The below setting is automatically set to ON (To mainly help simplify the input requirement from the user).
+If MediaInfo Plugin global Enabled is set to on.  **The below setting is automatically set to ON** (To mainly help simplify the input requirement from the user).
 
 ![image](https://user-images.githubusercontent.com/5146466/170722983-81d304e1-76cc-4006-80b3-c42e57725183.png)
 
