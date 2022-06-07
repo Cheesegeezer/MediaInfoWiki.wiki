@@ -123,7 +123,7 @@ If you note that an item has repeatedly not updated - then please look in the em
 
 ### 11. Known Issues
 
-10.1 - Docker
+11.1 - Docker
 
 As this plugin requires third party executables that are not part of the Official Emby Docker build - this unfortunately means that it is not currently possible to use this Plugin if using Docker.
 
