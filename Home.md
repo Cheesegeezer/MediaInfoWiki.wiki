@@ -115,6 +115,12 @@ If MediaInfo Plugin global Enabled is set to on.  The below setting is automatic
 
 Just need to select Prefer Embedded Titles, which is from the Library setting and advanced Tab
 
+### 10. Known Issues
+
+10.1 - Docker
+
+As this plugin requires third party executables that are not part of the Official Emby Docker build - this unfortunately means that it is not currently possible to use this Plugin if using Docker.
+
 
 
 
