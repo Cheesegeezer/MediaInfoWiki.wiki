@@ -76,19 +76,16 @@ For Example this is with all settings On for video
 
 ![image](https://user-images.githubusercontent.com/5146466/172378139-36a17e72-718d-463c-91c3-1c6608f804db.png)
 
-### 5.  Audio Settings
-
-![image](https://user-images.githubusercontent.com/5146466/172378139-36a17e72-718d-463c-91c3-1c6608f804db.png)
-
-> **Abbreviate Names** : This is mainly for Android**TV** or FireTV where there is limited space for displaying the track info.
+> **Abbreviate Names** - This is mainly for Android**TV** or FireTV where there is limited space for displaying the track info.
 It uses some Abbreviation on Full names to shorten them.  TrueHD will be shortened to THD for example.  Some of the abbreviations are outside of the Plugin control such as the word 'Digital' - thus Dolby Digital 5.1 becomes Dolby 5.1 and Dolby Digital 5.1 Plus becomes Dolby Plus
 
-> **Show Sample Rate**
-> **Bit Depth**
+> **Show Sample Rate** - For the Audiophiles out there - Add the Sample Rate to the Audio Codec.
+
+> **Show Bit Depth** - For the Audiophiles out there - Add the Bit Depth to the Audio Codec.
 
 > **Show the Default Track** - If there are more than one Audio Track in the container this will show which track is the default one.  However, if there is only one Audio track in the file, even with this setting on, "Default" will not be shown to conserve space.
 
-> **RBJTech Style Formatting** - Is one that puts the channels after the Codec followed by the Extensions for Audio Tracks in Square Brackets. It's also a format that has been tested on Fire TV and Android TV to ensure that all tracks display correctly.
+> **RBJTech Style Formatting** - Is one that puts the channels after the Codec followed by the Extensions for Audio Tracks in Square Brackets. for example, it will shows **Dolby THD 7.1 [Atmos]** instead of **Dolby TrueHD Atmos 7.1**.  It's also a format that has been tested on Fire TV and Android TV to ensure that all named tracks display correctly in the limited space available.
 
 ### 6.  RESET OPTIONS
 
