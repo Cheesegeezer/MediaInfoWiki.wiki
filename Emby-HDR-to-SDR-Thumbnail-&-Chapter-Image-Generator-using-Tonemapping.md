@@ -51,11 +51,17 @@ Once downloaded/installed - simply point to biftool.exe in the option below -
 
 Currently the plugin only saves the tonemapped BIF files when they are stored with the source files.  This option is turned on in the Library settings by toggling the Advanced bar -
 
-![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/advanced.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/advanced.PNG)
+This will need to be carried out on each library that contains Movies or Episodes
+
+![image](https://user-images.githubusercontent.com/5146466/172390634-6dd65776-265a-4842-99ae-645d9b09175a.png)
+
+Turn on Advance options
+
+![image](https://user-images.githubusercontent.com/5146466/172390720-43a8bc02-e360-400b-b5e1-c3b070c1cb98.png)
 
 and then ticking the option to store with the source media -
 
-![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/save_location.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/save_location.PNG)
+![image](https://user-images.githubusercontent.com/5146466/172390788-6df1c093-27cf-41de-a6c1-b0a5164f7d06.png)
 
 As an example - if my source file was in _c:\media\mymovie.mkv_ - then the associated bif file would now be created in _c:\media\mymovie.bif_
 
