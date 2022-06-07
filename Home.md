@@ -72,7 +72,7 @@ For Example this is with all settings On for video
 
 ![image](https://user-images.githubusercontent.com/5146466/170714520-548724d3-3a05-4cc0-a400-c09fcd115cce.png)
 
-### 5.  Audio Settings - Work in Progress
+### 5.  Audio Settings
 
 ![image](https://user-images.githubusercontent.com/5146466/172378139-36a17e72-718d-463c-91c3-1c6608f804db.png)
 
