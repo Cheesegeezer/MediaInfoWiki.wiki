@@ -97,7 +97,7 @@ If you want to remove all the embedded track titles from your files, run the RES
 
 ### 7. Exclude Options
 
-If you wish to exclude an Item from either a Reset, Refresh or initial update - then just add that Items unique emby Id into the list.  For more than one item, separate them by commas.
+If you wish to exclude an Item from either a Reset, Refresh or initial update - then just add that Items unique emby Id into the list.  For more than one item, separate them by commas.  This is particularly useful if you wish to keep your own titles or for Imax Enhanced DTS:X tracks where there is a fault in correctly identifying the DTS:X track (mediaInfo issue not this plugin issue)
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/exclude.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/exclude.PNG)
 
