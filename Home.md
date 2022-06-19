@@ -1,6 +1,6 @@
 # Welcome to the MediaInfo for Emby wiki Page
 
-![image](https://user-images.githubusercontent.com/5146466/171925833-fe6c7c0e-23a5-4bc6-a425-6900d09fb1f7.png)
+![image](https://user-images.githubusercontent.com/5146466/174478042-886987a1-cef0-4584-8dd2-f0d8fd66c1c2.png)
 
 
 ## THIS PLUGIN WILL REPLACE EMBEDDED TRACK TITLES TO YOUR MKV FILES
