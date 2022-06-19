@@ -48,10 +48,12 @@ With this enabled - the plugin will automatically set your settings to **"Prefer
 Disabling this, is like removing the plugin, except it stays on your server and keeps your settings.  Disabling this will also hide the Task in the Schedule Task Menu
 
 ### 2. Auto Run Options
-![image](https://user-images.githubusercontent.com/5146466/170717799-1d77492c-1af5-4d7d-b0db-bde991c2bda4.png)
+![image](https://user-images.githubusercontent.com/5146466/174478088-67243c8e-dee4-406e-abda-164dddf74b74.png)
 
 This will automatically run the library scan after MediaInfo task has completed.  
 If you have Real Time Monitoring enabled.  The results will start to process in the background, however I have found that completing the Library scan ensures that all embedded titles have been updated in the Emby Client UI.
+
+Real Time Monitoring - Once Emby has detected a new item has been added - MediaInfo Plugin will wait 3 minutes before it starts to process the file... these 3 minutes just allow Emby to finish up what it needs to do.
 
 ### 3.  Library Selection Options
 ![image](https://user-images.githubusercontent.com/5146466/170712833-d6dd89d4-202e-45f6-abaf-c9e1addc06f2.png)
