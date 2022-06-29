@@ -4,6 +4,7 @@
 ## 1. Windows
 
 [MediaInfo - Windows (use CLI Versions!)](https://mediaarea.net/en/MediaInfo/Download/Windows)
+[MKVtoolnix (containing mkvpropedit) - Windows Download Area ](https://mkvtoolnix.download/downloads.html#windows)
 
 ## 2. Synology NAS
 __Courtesy of Frostbyte__
@@ -17,10 +18,12 @@ Here's the repository, which you will need to add to Package Center in order to 
 ## 3. MAC
 
 [MediaInfo - Mac (use CLI versions!)](https://mediaarea.net/en/MediaInfo/Download/Mac_OS)
+[MKVtoolnix (containing mkvpropedit) - Mac Download Area ](https://mkvtoolnix.download/downloads.html#macosx)
 
 ## 4. Linux
 
-[Various Linux Repositories are available](https://mediaarea.net/en/MediaInfo/Download)
+[MediaInfo - Various Linux Repositories are available](https://mediaarea.net/en/MediaInfo/Download)
+[MKVtoolnix (containing mkvpropedit) - Download Area ](https://mkvtoolnix.download/downloads.html)
 
 ## 5. Docker
 
