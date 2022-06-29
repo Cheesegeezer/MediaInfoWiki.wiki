@@ -3,6 +3,8 @@
 
 ## 1. Windows
 
+[MediaInfo - Windows (use CLI Versions!)](https://mediaarea.net/en/MediaInfo/Download/Windows)
+
 ## 2. Synology NAS
 __Courtesy of Frostbyte__
 
@@ -14,7 +16,11 @@ Here's the repository, which you will need to add to Package Center in order to 
 
 ## 3. MAC
 
+[MediaInfo - Mac (use CLI versions!)](https://mediaarea.net/en/MediaInfo/Download/Mac_OS)
+
 ## 4. Linux
+
+[Various Linux Repositories are available](https://mediaarea.net/en/MediaInfo/Download)
 
 ## 5. Docker
 
