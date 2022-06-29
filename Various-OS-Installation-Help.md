@@ -22,7 +22,7 @@ Here's the repository, which you will need to add to Package Center in order to 
 
 ## 4. Linux
 
-* [MediaInfo - Various Linux Repositories are available](https://mediaarea.net/en/MediaInfo/Download)
+* [MediaInfo - Various Linux Repositories are available - use CLI versions!](https://mediaarea.net/en/MediaInfo/Download)
 * [MKVtoolnix (containing mkvpropedit) - Download Area ](https://mkvtoolnix.download/downloads.html)
 
 ## 5. Docker
