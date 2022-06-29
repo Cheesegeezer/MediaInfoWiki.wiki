@@ -22,6 +22,8 @@ Here's the repository, which you will need to add to Package Center in order to 
 
 ## 4. Linux
 
+There may be some issues with the emby libstdc++ library that MediaInfo has a dependency on.  If there are, then please refer to [this](https://emby.media/community/index.php?/topic/108984-mediainfo-for-emby-pluginhdr-vision-atmos-dtsx/&do=findComment&comment=1159179) post in the emby forums to re-point mediainfo to use the external (newer) library.
+
 * [MediaInfo - Various Linux Repositories are available - use CLI versions!](https://mediaarea.net/en/MediaInfo/Download)
 * [MKVtoolnix (containing mkvpropedit) - Download Area ](https://mkvtoolnix.download/downloads.html)
 
