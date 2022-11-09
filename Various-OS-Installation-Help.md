@@ -29,5 +29,55 @@ There may be some issues with the emby libstdc++ library that MediaInfo has a de
 
 ## 5. Docker
 
-As this plugin requires third party executables that are not part of the Official Emby Docker build - this unfortunately means that it is not currently possible to use this Plugin if using Docker.
+Many thanks to @MrLinford from the emby forums for providing the instructions below. 
+
+Link to the page here - [Link](https://emby.media/community/index.php?/topic/108984-mediainfo-for-emby-pluginhdr-vision-atmos-dtsx/&do=findComment&comment=1199485)
+
+**First you need to connect to the emby containter:**
+
+`docker exec -it <container> bash`
+
+---
+
+**Install mediainfo (https://mediaarea.net/en/MediaInfo/Download/Ubuntu):**
+
+`apt-get install mediainfo`
+
+---
+
+**Install mkvtoolnix (https://mkvtoolnix.download/downloads.html#ubuntu):**
+
+`curl -o /usr/share/keyrings/gpg-pub-moritzbunkus.gpg https://mkvtoolnix.download/gpg-pub-moritzbunkus.gpg`
+
+`cd /etc/apt/sources.list.d`
+
+`touch mkvtoolnix.download.list`
+
+`cat > mkvtoolnix.download.list`
+
+**Paste the below the Crtl+D to exit:**
+
+    deb [signed-by=/usr/share/keyrings/gpg-pub-moritzbunkus.gpg] https://mkvtoolnix.download/ubuntu/ jammy main
+    deb-src [signed-by=/usr/share/keyrings/gpg-pub-moritzbunkus.gpg] https://mkvtoolnix.download/ubuntu/ jammy main
+
+Now simply run `apt update` followed by `apt install mkvtoolnix mkvtoolnix-gui`
+
+---
+
+**Download BifTool Executables:**
+
+`curl -Lo /tmp/biftool_linux.zip https://github.com/rokudev/samples/raw/master/utilities/bif%20tool/biftool_linux.zip`
+
+**Installed unzip:**
+
+`apt-get install unzip`
+
+
+**Extract BifTool zip file to /bin/:**
+
+`unzip /tmp/biftool_linux.zip -d /bin`
+
+---
+
+Configure the Media Toolbox plugin, applications installed will be located in `/bin/`
 
