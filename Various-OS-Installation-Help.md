@@ -60,7 +60,7 @@ Link to the page here - [Link](https://emby.media/community/index.php?/topic/108
     deb [signed-by=/usr/share/keyrings/gpg-pub-moritzbunkus.gpg] https://mkvtoolnix.download/ubuntu/ jammy main
     deb-src [signed-by=/usr/share/keyrings/gpg-pub-moritzbunkus.gpg] https://mkvtoolnix.download/ubuntu/ jammy main
 
-Now simply run `apt update` followed by `apt install mkvtoolnix mkvtoolnix-gui`
+Now simply run `apt update` followed by `apt install mkvtoolnix=70.0.0-0~ubuntu2204bunkus01 mkvtoolnix-gui=70.0.0-0~ubuntu2204bunkus01`
 
 ---
 
