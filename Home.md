@@ -133,9 +133,8 @@ If you note that an item has repeatedly not updated - then please look in the em
 
 ### 11. Known Issues
 
-11.1 - Docker
+11.1 - Docker - 09/11/2022 - Now resolved - See [here](https://github.com/Cheesegeezer/MediaInfoWiki/wiki/Various-OS-Installation-Help#5-docker)
 
-As this plugin requires third party executables that are not part of the Official Emby Docker build - this unfortunately means that it is not currently possible to use this Plugin if using Docker.
 
 
 
