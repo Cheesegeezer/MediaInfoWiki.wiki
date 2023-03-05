@@ -15,6 +15,8 @@ Here's the repository, which you will need to add to Package Center in order to 
 
 ![image](https://user-images.githubusercontent.com/5146466/171997841-3682e6a5-1f74-46c8-aaa5-19ca1f4a7c98.png)
 
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/synology_appstore.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/synology_appstore.jpg)
+
 ## 3. MAC
 
 * [MediaInfo - Mac (use CLI versions!)](https://mediaarea.net/en/MediaInfo/Download/Mac_OS)
