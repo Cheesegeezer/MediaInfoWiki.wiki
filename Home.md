@@ -129,9 +129,15 @@ Just need to select Prefer Embedded Titles, which is from the Library setting an
 
 Android TV (such as the Nvidia Shield) has an extra configuration that defaults to ON that shows the results of the Plugin -
 
-[https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133915.png](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133915.png)
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133915.png](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133915.png)
 
-If this is not selected, then the 'Title' information will not be shown.
+Shows the Title -
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133827.png](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133827.png)
+
+If this is **not** selected, then the 'Title' information will not be shown -
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-134130.png](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-134130.png)
 
 ### 10. Failed Items
 
