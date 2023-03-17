@@ -125,13 +125,13 @@ If MediaInfo Plugin global Enabled is set to on.  **The below setting is automat
 
 Just need to select Prefer Embedded Titles, which is from the Library setting and advanced Tab
 
-#### 9.1 Android TV Specific Configuration
+#### 9.1 Android TV Specific Configuration (Playback Settings > Pre-Playback Media Selections)
 
 Android TV (such as the Nvidia Shield) has an extra configuration that defaults to ON that shows the results of the Plugin -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133915.png](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133915.png)
 
-Shows the Title -
+When selected, this shows the Title -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133827.png](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133827.png)
 
