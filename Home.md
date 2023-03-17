@@ -125,6 +125,14 @@ If MediaInfo Plugin global Enabled is set to on.  **The below setting is automat
 
 Just need to select Prefer Embedded Titles, which is from the Library setting and advanced Tab
 
+#### 9.1 Android TV Specific Configuration
+
+Android TV (such as the Nvidia Shield) has an extra configuration that defaults to ON that shows the results of the Plugin -
+
+[https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133915.png](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-133915.png)
+
+If this is not selected, then the 'Title' information will not be shown.
+
 ### 10. Failed Items
 
 If updating the MKV fails for whatever reason (usually because the file is locked) then the Plugin will not add it to the processed list and thus it will try again on the next scheduled run.
