@@ -8,9 +8,9 @@
 
 ***
 
-## Initial Setup
+## 1. Initial Setup
 
-### 1. Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
+### 1.1 Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
 
 For more Help on your specific system - **[PLEASE CHECK HERE](https://github.com/Cheesegeezer/MediaInfoWiki/wiki/Various-OS-Installation-Help)**
 
@@ -36,18 +36,18 @@ Once downloaded, Select the file paths in the plugin to point to the respective 
 
 ***
 
-## Settings
+## 2. Settings
 
 **Toggling the switches will autosave the selection (No need to click SAVE)**
 
-### 1. Global Option to Enable MediaInfo.  
+### 2.1 - Global Option to Enable MediaInfo.  
 ![image](https://user-images.githubusercontent.com/5146466/170712411-156d7857-2721-452f-b9b2-65183fc84900.png)
 
 With this enabled - the plugin will automatically set your settings to **"Prefer Embedded Titles"** - See Point 8 Below
 
 Disabling this, is like removing the plugin, except it stays on your server and keeps your settings.  Disabling this will also hide the Task in the Schedule Task Menu
 
-### 2. Auto Run Options
+### 2.2 - Auto Run Options
 ![image](https://user-images.githubusercontent.com/5146466/174478088-67243c8e-dee4-406e-abda-164dddf74b74.png)
 
 This will automatically run the library scan after MediaInfo task has completed.  
@@ -55,19 +55,19 @@ If you have Real Time Monitoring enabled.  The results will start to process in 
 
 Real Time Monitoring - Once Emby has detected a new item has been added - MediaInfo Plugin will wait 3 minutes before it starts to process the file... these 3 minutes just allow Emby to finish up what it needs to do.
 
-### 3.  Library Selection Options
+### 2.3 - Library Selection Options
 
 Use the + to select which libraries are used for processing.  This will only work on Types Movie and Episodes, this will not run on music or anything else that isn't in a Movie or TV Series Library.  Scroll up/down to see all the libraries you have added if you have many.
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/lib_sel.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/lib_sel.jpg)
 
-### 4. Item Tagging
+### 2.4 - Item Tagging
 
 Using this option will ADD the specialist Audio and Video details as Emby Tags to the item.  These can then be used to further sort or filter items. 
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/tagging.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/tagging.jpg)
 
-### 5.  Video Display Settings
+### 2.5 - Video Display Settings
 These settings will adjust how the overall look will be displayed on your Emby Client
 ![image](https://user-images.githubusercontent.com/5146466/170713447-9409ebe2-877e-4260-b885-aa3ed4c381ca.png)
 
@@ -81,7 +81,7 @@ For Example this is with all settings On for video
 
 ![image](https://user-images.githubusercontent.com/5146466/170714520-548724d3-3a05-4cc0-a400-c09fcd115cce.png)
 
-### 6.  Audio Settings
+### 2.6 - Audio Settings
 
 ![image](https://user-images.githubusercontent.com/5146466/172378139-36a17e72-718d-463c-91c3-1c6608f804db.png)
 
@@ -96,7 +96,7 @@ It uses some Abbreviation on Full names to shorten them.  TrueHD will be shorten
 
 > **RBJTech Style Formatting** - This puts the channels after the Codec followed by the Extensions for Audio Tracks in Square Brackets. For example, it will shows **Dolby THD 7.1 [Atmos]** instead of **Dolby TrueHD Atmos 7.1**.  It's also a format that has been tested on Fire TV and Android TV to ensure that all named tracks display correctly in the limited space available.
 
-### 7. Exclude List
+### 2.7 - Exclude List
 
 If you wish to exclude an Item from either a Reset, Refresh or initial update - then just add that Items unique emby Id into the list.  For more than one item, separate them by commas.  This is particularly useful if you wish to keep your own titles or for Imax Enhanced DTS:X tracks where there is a fault in correctly identifying the DTS:X track (mediaInfo issue not this plugin issue)
 
@@ -106,13 +106,13 @@ The Item Id can be found in a browser by looking at the browser address bar -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/id.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/id.PNG)
 
-### 8. Reprocess Items
+### 2.8 - Reprocess Items
 
 As the name suggests, this is a way to reprocess an item(s) if the MKV attributes have changed.  ie you have modified the video and/or audio attributes of the file.  Add via as CSV if there are multiple entries.  Use the Item Id.
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/reprocess.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/reprocess.jpg)
 
-### 9.  Reset Options
+### 2.9 - Reset Options
 
 ![image](https://user-images.githubusercontent.com/5146466/170715556-3b338759-bd43-4ff4-8ea9-8e812455ed6b.png)
 
@@ -120,7 +120,7 @@ The Main option here while you test to get it how you want to look is the REFRES
 
 If you want to remove all the embedded track titles from your files, run the RESET option to clear them.
 
-### 10. MKV Version Check Overwrite
+### 2.10 - MKV Version Check Overwrite
 
 A check has been added to verify a known working version of MKVPROPEDIT.  A previous version of this _external_ app was released which destroyed the MKV header and thus we have blacklisted this version.  However, for all NEW versions of MKVPROPEDIT since the plugin release, we are unable to verify it's function - thus, if you wish to use the very latest (to note, there is no need to, it will not add any functionality to this plugin ..) then you need to check this box to confirm you are now responsible for any testing !   Our recommendation is just keep a separate known working version and point the plugin to that during the setup. 
 
@@ -144,7 +144,7 @@ If MediaInfo Plugin global Enabled is set to on.  **The below setting is automat
 
 Just need to select Prefer Embedded Titles, which is from the Library setting and advanced Tab
 
-#### 4.1 Android TV Specific Configuration (Playback Settings > Pre-Playback Media Selections)
+#### 4.1 - Android TV Specific Configuration (Playback Settings > Pre-Playback Media Selections)
 
 Android TV (such as the Nvidia Shield) has an extra configuration that defaults to ON that shows the results of the Plugin -
 
@@ -167,18 +167,4 @@ If you note that an item has repeatedly not updated - then please look in the em
 ## 6. Known Issues
 
 11.1 - Docker - 09/11/2022 - Now resolved - See [here](https://github.com/Cheesegeezer/MediaInfoWiki/wiki/Various-OS-Installation-Help#5-docker)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
