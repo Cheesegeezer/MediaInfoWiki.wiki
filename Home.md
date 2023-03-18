@@ -2,15 +2,14 @@
 
 ![image](https://user-images.githubusercontent.com/5146466/174478042-886987a1-cef0-4584-8dd2-f0d8fd66c1c2.png)
 
-
-## THIS PLUGIN WILL REPLACE EMBEDDED TRACK TITLES TO YOUR MKV FILES
-## THIS WILL ONLY WORK ON MKV FILES
+THIS PLUGIN WILL REPLACE EMBEDDED TRACK TITLES TO YOUR MKV FILES
+THIS WILL ONLY WORK ON MKV FILES
 
 ***
 
 ## 1. Initial Setup
 
-### 1.1 Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
+### 1.1 - Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
 
 For more Help on your specific system - **[PLEASE CHECK HERE](https://github.com/Cheesegeezer/MediaInfoWiki/wiki/Various-OS-Installation-Help)**
 
