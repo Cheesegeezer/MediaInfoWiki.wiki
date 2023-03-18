@@ -8,9 +8,9 @@
 
 ***
 
-### Lets walk thru the Initial Setup
+## Initial Setup
 
-## 1. Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
+### 1. Downloading Software - Links are provided on the MediaInfo Plugin Settings Page
 
 For more Help on your specific system - **[PLEASE CHECK HERE](https://github.com/Cheesegeezer/MediaInfoWiki/wiki/Various-OS-Installation-Help)**
 
@@ -36,7 +36,7 @@ Once downloaded, Select the file paths in the plugin to point to the respective 
 
 ***
 
-### Lets Look at the Settings now
+## Settings
 
 **Toggling the switches will autosave the selection (No need to click SAVE)**
 
@@ -56,9 +56,10 @@ If you have Real Time Monitoring enabled.  The results will start to process in 
 Real Time Monitoring - Once Emby has detected a new item has been added - MediaInfo Plugin will wait 3 minutes before it starts to process the file... these 3 minutes just allow Emby to finish up what it needs to do.
 
 ### 3.  Library Selection Options
-![image](https://user-images.githubusercontent.com/5146466/170712833-d6dd89d4-202e-45f6-abaf-c9e1addc06f2.png)
 
-These are very self explanatory - This will only work on Types Movie and Episodes, this will not run on music or anything else that isn't in a Movie or TV Series Library.
+Use the + to select which libraries are used for processing.  This will only work on Types Movie and Episodes, this will not run on music or anything else that isn't in a Movie or TV Series Library.  Scroll up/down to see all the libraries you have added if you have many.
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/lib_sel.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/lib_sel.jpg)
 
 ### 4.  Video Display Settings
 These settings will adjust how the overall look will be displayed on your Emby Client
@@ -117,7 +118,7 @@ Once you have set all your options, Run the Schedule task.  You can also edit th
 
 ***
 
-### 9. Getting the titles to Display in Emby UI Clients
+## 3. Getting the titles to Display in Emby UI Clients
 
 If MediaInfo Plugin global Enabled is set to on.  **The below setting is automatically set to ON** (To mainly help simplify the input requirement from the user).
 
