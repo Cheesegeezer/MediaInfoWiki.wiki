@@ -61,7 +61,13 @@ Use the + to select which libraries are used for processing.  This will only wor
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/lib_sel.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/lib_sel.jpg)
 
-### 4.  Video Display Settings
+### 4. Item Tagging
+
+Using this option will ADD the specialist Audio and Video details as Emby Tags to the item.  These can then be used to further sort or filter items. 
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/tagging.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/tagging.jpg)
+
+### 5.  Video Display Settings
 These settings will adjust how the overall look will be displayed on your Emby Client
 ![image](https://user-images.githubusercontent.com/5146466/170713447-9409ebe2-877e-4260-b885-aa3ed4c381ca.png)
 
@@ -75,7 +81,7 @@ For Example this is with all settings On for video
 
 ![image](https://user-images.githubusercontent.com/5146466/170714520-548724d3-3a05-4cc0-a400-c09fcd115cce.png)
 
-### 5.  Audio Settings
+### 6.  Audio Settings
 
 ![image](https://user-images.githubusercontent.com/5146466/172378139-36a17e72-718d-463c-91c3-1c6608f804db.png)
 
@@ -90,17 +96,7 @@ It uses some Abbreviation on Full names to shorten them.  TrueHD will be shorten
 
 > **RBJTech Style Formatting** - This puts the channels after the Codec followed by the Extensions for Audio Tracks in Square Brackets. For example, it will shows **Dolby THD 7.1 [Atmos]** instead of **Dolby TrueHD Atmos 7.1**.  It's also a format that has been tested on Fire TV and Android TV to ensure that all named tracks display correctly in the limited space available.
 
-### 6.  RESET OPTIONS
-
-![image](https://user-images.githubusercontent.com/5146466/170715556-3b338759-bd43-4ff4-8ea9-8e812455ed6b.png)
-
-The Main option here while you test to get it how you want to look is the REFRESH.  This will clear the stored list(so items don't get reprocessed everytime) and just overwrite the existing embedded.
-
-If you want to remove all the embedded track titles from your files, run the RESET option to clear them.
-
-***
-
-### 7. Exclude Options
+### 7. Exclude List
 
 If you wish to exclude an Item from either a Reset, Refresh or initial update - then just add that Items unique emby Id into the list.  For more than one item, separate them by commas.  This is particularly useful if you wish to keep your own titles or for Imax Enhanced DTS:X tracks where there is a fault in correctly identifying the DTS:X track (mediaInfo issue not this plugin issue)
 
@@ -110,7 +106,29 @@ The Item Id can be found in a browser by looking at the browser address bar -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/id.PNG](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/id.PNG)
 
-### 8.  Running the Schedule Task
+### 8. Reprocess Items
+
+As the name suggests, this is a way to reprocess an item(s) if the MKV attributes have changed.  ie you have modified the video and/or audio attributes of the file.  Add via as CSV if there are multiple entries.  Use the Item Id.
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/reprocess.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/reprocess.jpg)
+
+### 9.  Reset Options
+
+![image](https://user-images.githubusercontent.com/5146466/170715556-3b338759-bd43-4ff4-8ea9-8e812455ed6b.png)
+
+The Main option here while you test to get it how you want to look is the REFRESH.  This will clear the stored list(so items don't get reprocessed everytime) and just overwrite the existing embedded.
+
+If you want to remove all the embedded track titles from your files, run the RESET option to clear them.
+
+### 10. MKV Version Check Overwrite
+
+A check has been added to verify a known working version of MKVPROPEDIT.  A previous version of this _external_ app was released which destroyed the MKV header and thus we have blacklisted this version.  However, for all NEW versions of MKVPROPEDIT since the plugin release, we are unable to verify it's function - thus, if you wish to use the very latest (to note, there is no need to, it will not add any functionality to this plugin ..) then you need to check this box to confirm you are now responsible for any testing !   Our recommendation is just keep a separate known working version and point the plugin to that during the setup. 
+
+![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/mkvcheck.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/mkvcheck.jpg)
+
+***
+
+## 3.  Running the Schedule Task
 
 ![image](https://user-images.githubusercontent.com/5146466/170718646-61d11d9d-9293-4105-b5f3-fe0c8ac4180c.png)
 
@@ -118,7 +136,7 @@ Once you have set all your options, Run the Schedule task.  You can also edit th
 
 ***
 
-## 3. Getting the titles to Display in Emby UI Clients
+## 4. Getting the titles to Display in Emby UI Clients
 
 If MediaInfo Plugin global Enabled is set to on.  **The below setting is automatically set to ON** (To mainly help simplify the input requirement from the user).
 
@@ -126,7 +144,7 @@ If MediaInfo Plugin global Enabled is set to on.  **The below setting is automat
 
 Just need to select Prefer Embedded Titles, which is from the Library setting and advanced Tab
 
-#### 9.1 Android TV Specific Configuration (Playback Settings > Pre-Playback Media Selections)
+#### 4.1 Android TV Specific Configuration (Playback Settings > Pre-Playback Media Selections)
 
 Android TV (such as the Nvidia Shield) has an extra configuration that defaults to ON that shows the results of the Plugin -
 
@@ -140,13 +158,13 @@ If this is **not** selected, then the 'Title' information will not be shown -
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-134130.png](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/Screenshot_20230317-134130.png)
 
-### 10. Failed Items
+## 5. Failed Items
 
 If updating the MKV fails for whatever reason (usually because the file is locked) then the Plugin will not add it to the processed list and thus it will try again on the next scheduled run.
 
 If you note that an item has repeatedly not updated - then please look in the emby log for details of the failure - it will show as a 'Warn' log type - and then check emby has write access to that MKV file.
 
-### 11. Known Issues
+## 6. Known Issues
 
 11.1 - Docker - 09/11/2022 - Now resolved - See [here](https://github.com/Cheesegeezer/MediaInfoWiki/wiki/Various-OS-Installation-Help#5-docker)
 
