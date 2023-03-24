@@ -18,7 +18,7 @@ If you wish to contribute a guide to help other users, **[head to the forums and
 ![image](https://user-images.githubusercontent.com/5146466/170710923-2dd99ecf-19c2-440b-bcc4-ac696d9829e1.png)
 
 
-First you will need to download MediaInfoCLI - it must be CLI version as the GUI version will not process the files.
+First you will need to download MediaInfoCLI - it must be **CLI** version as the GUI version will not process the files.
 Example for Windows.
 
 ![image](https://user-images.githubusercontent.com/5146466/170711103-b4212a1b-4c31-4366-9928-0b22f2d83aa3.png)
