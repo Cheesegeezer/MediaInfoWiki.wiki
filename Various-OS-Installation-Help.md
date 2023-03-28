@@ -66,6 +66,10 @@ Link to the page here - [Link](https://emby.media/community/index.php?/topic/108
 
 Now simply run `apt update` followed by `apt install mkvtoolnix=70.0.0-0~ubuntu2204bunkus01 mkvtoolnix-gui=70.0.0-0~ubuntu2204bunkus01`
 
+##6. Nvidia Shield (Server)
+
+Unfortunately it is not possible to run this Plugin when using the Nvidia Shield as an Emby server, as while MediaInfo itself is available via the Google Play Store, the MKVTOOLNIX utilities containing the required MKVPROPEDIT is not.
+
 ---
 
 **Download BifTool Executables:**
