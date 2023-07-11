@@ -15,6 +15,8 @@ Here's the repository, which you will need to add to Package Center in order to 
 
 ![image](https://user-images.githubusercontent.com/5146466/171997841-3682e6a5-1f74-46c8-aaa5-19ca1f4a7c98.png)
 
+**CAUTION - DSM v7.2 is NOT compatible with the Synocommunity verions.   If using DSM 7.2 - you will need to source the external applications yourself (mediainfocli and mkvpropedit) and then re-point the Plugin to the new versions once updated.   We cannot provide direct support for this unfortunately, but once uploaded, the Plugin should work again. **
+
 ### File paths in Plugin - (thanks @Teddyknuddel)
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/synology_appstore.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/synology_appstore.jpg)
