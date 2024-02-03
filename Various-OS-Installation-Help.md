@@ -21,6 +21,8 @@ Here's the repository, which you will need to add to Package Center in order to 
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/synology_appstore.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/synology_appstore.jpg)
 
+__Courtesy of Kaledi__
+
 Note - if you have a Synology capable of running a virtual machine - then you may be able to run this Plugin on 6.2 while your main NAS runs a newer version.
 [link to details on emby forums - thanks kaledi](https://emby.media/community/index.php?/topic/108984-mediainfo-for-emby-pluginhdr-vision-atmos-dtsx/&do=findComment&comment=1321080)
 
