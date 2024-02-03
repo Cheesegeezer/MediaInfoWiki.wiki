@@ -21,6 +21,23 @@ Here's the repository, which you will need to add to Package Center in order to 
 
 ![https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/synology_appstore.jpg](https://github.com/Cheesegeezer/MediaInfoWiki/blob/main/synology_appstore.jpg)
 
+Note - if you have a Synology capable of running a virtual machine - then you may be able to run this Plugin on 6.2 while your main NAS runs a newer version.
+[link to details on emby forums - thanks kaledi](https://emby.media/community/index.php?/topic/108984-mediainfo-for-emby-pluginhdr-vision-atmos-dtsx/&do=findComment&comment=1321080)
+
+1. Open Virtual manager in DSM and create a virtual NAS with DSM 6.2 - this is available on the Synology website - most NAS have 1 licence installed to allow for a virtual machine.
+
+2. Set the virtual hardware for the machine (I use 2 processors, 4GB of RAM and 30GB HDD)
+
+3. Start the virtual DSM and set it up like any other NAS#
+
+4. Map virtual folders in the virtual DSM to the folder where your media is stored (in my case on the physical NAS).  I used CIFS as for some reason some folders wouldn't map using NFS, whilst other would and all permissions were the same.  Anyhow, it doesn't really matter which protocol to use.  Instructions for mapping folders are available on the Synology wesbite, but it si pretty intuitive to do it without the instructions.
+
+5. Manually install Emby Server and set that up including creating the libraries you want to apply this plug in.  Install any plugins you want to use, including this one.
+
+6. Obtain mediainfo and mkvtoolnix from https://synocommunity.com/packages and manually install - I could get DSM to directly connect with this library
+
+7. Use plugin as normal.
+
 ## 3. MAC
 
 * [MediaInfo - Mac (use CLI versions!)](https://mediaarea.net/en/MediaInfo/Download/Mac_OS)
