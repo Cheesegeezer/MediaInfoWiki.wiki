@@ -62,6 +62,8 @@ Link to the page here - [Link](https://emby.media/community/index.php?/topic/108
 
 `docker exec -it <container> bash`
 
+@SimCity from the Emby Forums has also kindly added this as a LSIO docker-mod - Please see [https://github.com/SimCity/emby-mediainfo-plugin-prereq](https://github.com/SimCity/emby-mediainfo-plugin-prereq)
+
 ---
 
 **Install mediainfo (https://mediaarea.net/en/MediaInfo/Download/Ubuntu):**
