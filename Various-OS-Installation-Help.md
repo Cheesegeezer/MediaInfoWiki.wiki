@@ -54,15 +54,13 @@ There may be some issues with the emby libstdc++ library that MediaInfo has a de
 
 ## 5. Docker
 
-Many thanks to @MrLinford from the emby forums for providing the instructions below. 
+Many thanks to **@MrLinford** from the emby forums for providing the instructions below. 
 
 Link to the page here - [Link](https://emby.media/community/index.php?/topic/108984-mediainfo-for-emby-pluginhdr-vision-atmos-dtsx/&do=findComment&comment=1199485)
 
 **First you need to connect to the emby containter:**
 
 `docker exec -it <container> bash`
-
-@SimCity from the Emby Forums has also kindly added this as a LSIO docker-mod - Please see [https://github.com/SimCity/emby-mediainfo-plugin-prereq](https://github.com/SimCity/emby-mediainfo-plugin-prereq)
 
 ---
 
@@ -107,6 +105,10 @@ Now simply run `apt update` followed by `apt install mkvtoolnix=70.0.0-0~ubuntu2
 ---
 
 Configure the Media Toolbox plugin, applications installed will be located in `/bin/`
+
+---
+
+**@SimCity** from the Emby Forums has also kindly added this as a LSIO docker-mod - Please see [https://github.com/SimCity/emby-mediainfo-plugin-prereq](https://github.com/SimCity/emby-mediainfo-plugin-prereq)
 
 ## 6. Nvidia Shield (Server)
 
