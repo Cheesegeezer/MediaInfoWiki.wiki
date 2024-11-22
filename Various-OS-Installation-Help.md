@@ -52,6 +52,8 @@ There may be some issues with the emby libstdc++ library that MediaInfo has a de
 * [MediaInfo - Various Linux Repositories are available - use CLI versions!](https://mediaarea.net/en/MediaInfo/Download)
 * [MKVtoolnix (containing mkvpropedit) - Download Area ](https://mkvtoolnix.download/downloads.html)
 
+__Please ensure you use the original path to the executables - ****symlinks**** will not work correctly.__
+
 ## 5. Docker
 
 Many thanks to **@MrLinford** from the emby forums for providing the instructions below. 
