@@ -58,7 +58,7 @@ __Please ensure you use the original path to the executables - ****symlinks**** 
 
 Many thanks to **@MrLinford** from the emby forums for providing the instructions below. 
 
-Link to the page here - [Link](https://emby.media/community/index.php?/topic/108984-mediainfo-for-emby-pluginhdr-vision-atmos-dtsx/&do=findComment&comment=1199485)
+Link to the page here (v2.0 - updated Dec 21 2026) - [Link](https://emby.media/community/topic/108984-mediainfo-for-emby-pluginhdr-vision-atmos-dtsx/page/68/#findComment-1556921)
 
 **First you need to connect to the emby containter:**
 
